@@ -163,6 +163,3 @@ More detail on model choice, training setup, and latency/throughput analysis is 
 - Native multi-class attack classification (replacing the current heuristic)
 - Unsupervised/continual learning for zero-day pattern detection
 
-## License
-
-No license has been added yet — add one (e.g. MIT) before treating this as open source.
