@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model checkpoints & large artifacts
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Data
+data/
+*.csv
+*.log
+
+# Frontend
+sentinellog-ui/node_modules/
+sentinellog-ui/build/
+sentinellog-ui/.pnp
+sentinellog-ui/.pnp.js
+sentinellog-ui/coverage/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Misc
+*.zip
